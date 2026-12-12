@@ -24,6 +24,30 @@
           "value": "这个猜想询问 Tribonacci 子移位中的每个词能否在词首连续出现同一个非空块的两个副本，且这样的块长度无上界。"
         }
       },
+      "review": {
+        "boundary_cases": "A factor of length zero is empty and imposes no extra restriction. A positive square half-length is required even when the threshold is zero, and every comparison lies inside the proposed prefix.",
+        "correspondence": {
+          "conclusion": "At each natural length threshold, there is a nonempty word whose double is a prefix of the chosen infinite word and whose doubled length reaches the threshold.",
+          "correspondence": "The finite stages represent the nested prefixes of the generator. Equal letters at indices separated by the positive half-length reconstruct precisely the two consecutive copies beginning at position zero.",
+          "definitions": "Section Two defines words, powers, languages and generated subshifts. Section Three gives the directive word and describes the standard words whose limit is the generator.",
+          "hypotheses": "The only restriction on the arbitrary one-sided infinite word is that its factors belong to the language of the standard Tribonacci word over the three-letter alphabet.",
+          "reviewer": "site-review-JhLLmBBYjD36y4zQbBCB_bY0W1qH1Fqs9BhvLd8sO24",
+          "scope": "The target formalizes the last sentence after Corollary Six dot Thirteen. It makes the conjecture for the whole subshift and leaves the square length dependent on the word and the threshold.",
+          "source_statement": "Page forty of the third arXiv version states Peltomäki’s expectation for every infinite word in the Tribonacci subshift and asks for square prefixes of unbounded length."
+        },
+        "dependencies": "The target uses Mathlib’s natural numbers, finite alphabet and list operations. The paper identifies the recurrence and connects its limit with the generated subshift.",
+        "domains": "The alphabet has three letters. Infinite words use natural indices, and finite standard words and factors are lists of letters. Stage, offset, threshold and half-length are natural numbers.",
+        "evidence": {
+          "audit_sha256": "2f593ec499dd9bd36c3d6fea7d47915113be56623ad00a21b9f57d8efa5df3d7",
+          "owner_pull_request": 1,
+          "proposal_sha256": "e761d3c598f88c7dcf09ad7efba6088921ae2b1062a6814dbe2f1090499b5b2d"
+        },
+        "nonvacuity": "The standard Tribonacci word itself belongs to the subshift. Each finite factor of it is contained in some stage because the stages are nested and their lengths grow without bound.",
+        "preparer": "site-publication-159800d42ff2875faa721b1bba39d81007f7d357",
+        "reviewer": "site-review-JhLLmBBYjD36y4zQbBCB_bY0W1qH1Fqs9BhvLd8sO24",
+        "source_sha256": "f3f3881f621c84ae11b7274288256d908d01a893815bf1af57bd27c16c5acb10",
+        "target_digest": "b62a5d277fb307ad0b15b929bdb5f1d980cc7320339fce6b556391120d84355c"
+      },
       "source": {
         "authors": [
           "Jarkko Peltomäki"
@@ -34,7 +58,7 @@
         "revision": "159800d42ff2875faa721b1bba39d81007f7d357",
         "sha256": "f3f3881f621c84ae11b7274288256d908d01a893815bf1af57bd27c16c5acb10"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "b62a5d277fb307ad0b15b929bdb5f1d980cc7320339fce6b556391120d84355c"
     }
   }
