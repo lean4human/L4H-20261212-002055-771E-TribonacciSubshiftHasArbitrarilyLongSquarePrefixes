@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Before a directive letter repeats, the initial words come from the base case and the fresh-letter formula of Lemma Three dot Three. The first repeated letter yields the first three-block step.",
+      "clause": "tribonacci-standard-words",
+      "conclusion": "The three initial words are zero, zero one, and zero one zero two. Each next word concatenates the three latest words in reverse order of their indices.",
+      "definitions": "The letters are the three named values of Fin three. The first list of each triple is the corresponding finite standard word.",
+      "dependencies": "Section Three dot One identifies the limit of the finite standard words. The two formulas of Lemma Three dot Three specialize to the displayed initial words and recursion.",
+      "hypotheses": "The generator has the cyclic directive with letters zero, one and two, hence each directive run has length one.",
+      "nonvacuity": "The initial lists are nonempty and nested by prefix. Each recurrence preserves the nesting and adds positive length, so their limit determines a one-sided infinite word.",
+      "quantifiers": "The initial triple is fixed and the natural recursion builds the next consecutive triple at every stage.",
+      "scope_and_credit": "Peltomäki identifies the directive of the Tribonacci word after Definition Three dot Four. The recursion records that generator explicitly in the Lean target.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Length zero yields the empty list on both sides. For positive length an overrun in the finite word makes the left list shorter, so equality rules it out.",
+      "clause": "generated-subshift",
+      "conclusion": "The list equality expresses exactly the required inclusion. A factor of the limit is found in a sufficiently long standard word, and each standard word is a prefix of the limit.",
+      "definitions": "Listing letters at successive indices from the start yields a contiguous factor. Dropping the offset and taking the length selects its proposed occurrence in a finite standard word.",
+      "dependencies": "Section Two defines the language by finite factors and the generated subshift by inclusion. The finite-stage encoding uses prefix nesting and unbounded lengths.",
+      "hypotheses": "Subshift membership is the restriction on the universally quantified stream, expressed by requiring an occurrence of every finite factor in the generator language.",
+      "nonvacuity": "The generator supplies a stream satisfying the condition, since any fixed contiguous block of it fits within a sufficiently long finite standard prefix.",
+      "quantifiers": "Each infinite word is universally quantified. For each start and length, the witnessing stage and offset may depend on that factor.",
+      "scope_and_credit": "Peltomäki’s subshift definition ranges over all one-sided words with the indicated factor inclusion. The registered conjecture quantifies over that full set.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first compared index is zero and the last is one less than the half-length. A zero threshold still requires a nonempty repeated block.",
+      "clause": "square-prefixes",
+      "conclusion": "The doubled half-length must reach the threshold. The equalities start at position zero and certify a prefix of that full doubled length.",
+      "definitions": "A square prefix consists of two consecutive copies of the first half-length letters. The pointwise equalities compare each letter of the first half with its position in the second half.",
+      "dependencies": "Section Two supplies the definitions of prefix, concatenation and powers. The target needs only these definitions and the fixed subshift membership condition.",
+      "hypotheses": "The stream is assumed to lie in the generated subshift. The threshold is arbitrary and the witness is required to have positive half-length.",
+      "nonvacuity": "The generator belongs to the quantified class. As the target requires witnesses at every threshold, any fixed finite list of positive half-lengths is insufficient.",
+      "quantifiers": "For every stream satisfying the factor condition and every natural threshold, the existential half-length may depend on that stream and threshold.",
+      "scope_and_credit": "The last sentence after Corollary Six dot Thirteen is Jarkko Peltomäki’s unnumbered Tribonacci conjecture. Proposition Six dot Fifteen addresses the standard word, and Proposition Six dot Eighteen bounds another exponent on the subshift.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "e761d3c598f88c7dcf09ad7efba6088921ae2b1062a6814dbe2f1090499b5b2d",
+  "repository": "lean4human/L4H-20261212-002055-771E-TribonacciSubshiftHasArbitrarilyLongSquarePrefixes",
+  "reviewer_operation": "site-review-JhLLmBBYjD36y4zQbBCB_bY0W1qH1Fqs9BhvLd8sO24",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The last sentence of the paragraph after Corollary Six dot Thirteen in the third arXiv version gives the entire conjecture. The audit covers the standard Tribonacci generator fixed by Section Three, the factor inclusion defining its one-sided subshift in Section Two, and the existence of an unbounded collection of square prefixes for every member. The preceding sentence about regular episturmian words places a different condition on partial quotients and poses a distinct conjecture. Peltomäki’s propositions on exponents establish results with their own stated domains and conclusions.",
+  "source_digest": "f3f3881f621c84ae11b7274288256d908d01a893815bf1af57bd27c16c5acb10",
+  "target_id": "proposition"
+}
