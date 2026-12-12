@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-002055-771E-TribonacciSubshiftHasArbitrarilyLongSquarePrefixes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Every one-sided infinite word $x$ in the Tribonacci subshift has arbitrarily long square prefixes. That is, for every $N\\in\\mathbb{N}$ there is a nonempty finite word $u$ such that $uu$ is a prefix of $x$ and $2|u|\\ge N$.",
+          "title": "Arbitrarily long square prefixes in the Tribonacci subshift",
+          "value": "The conjecture asks whether every word in the Tribonacci subshift starts with two copies of a nonempty block at arbitrarily large lengths."
+        },
+        "zh": {
+          "statement": "Tribonacci 子移位中的每个单侧无限词 $x$ 都有任意长的平方前缀。也就是说，对每个 $N\\in\\mathbb{N}$，都存在非空有限词 $u$，使得 $uu$ 是 $x$ 的前缀，且 $2|u|\\ge N$。",
+          "title": "Tribonacci 子移位中的任意长平方前缀",
+          "value": "这个猜想询问 Tribonacci 子移位中的每个词能否在词首连续出现同一个非空块的两个副本，且这样的块长度无上界。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Jarkko Peltomäki"
+        ],
+        "locator": "Page forty, the last sentence of the paragraph immediately following Corollary Six dot Thirteen.",
+        "path": "README.md",
+        "prior_credit": "Jarkko Peltomäki stated this expectation and computed the initial critical exponent of the standard Tribonacci word in Proposition Six dot Fifteen. He bounded the Diophantine exponent throughout the subshift in Proposition Six dot Eighteen.",
+        "revision": "159800d42ff2875faa721b1bba39d81007f7d357",
+        "sha256": "f3f3881f621c84ae11b7274288256d908d01a893815bf1af57bd27c16c5acb10"
+      },
+      "state": "preparing",
+      "target_digest": "b62a5d277fb307ad0b15b929bdb5f1d980cc7320339fce6b556391120d84355c"
+    }
+  }
 }
